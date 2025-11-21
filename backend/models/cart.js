@@ -1,0 +1,7 @@
+const mongoose = require("mongoose");
+
+module.exports = mongoose.model("Cart", new mongoose.Schema({
+    userId: String,
+    productId: String,
+    quantity: Number
+}));
